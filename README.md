@@ -10,7 +10,7 @@ Focused on clean UI, scalable architecture, and practical backend fundamentals.
 
 Currently sharpening my skills to become job-ready, not just course-complete.
 
-* 🌍  I'm based in India 🇮🇳 (Kolhapur / Pune region)
+* 🌍  I'm based in India 🇮🇳 (Kolhapur)
 * 🖥️  See my portfolio at [Portfolio](http://preetam-patil.vercel.app/)
 * ✉️  You can contact me at [pritampatil6000@gmail.com](mailto:pritampatil6000@gmail.com)
 * 🧠  I'm currently learning Data Structures & Algorithms (Python) , Advanced React patterns and Backend fundamentals (Node.js + Express)
