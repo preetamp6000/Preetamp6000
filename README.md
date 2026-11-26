@@ -15,7 +15,7 @@
 - 🎓 B.Tech in Computer Science & Engineering
 - 📚 PGCP in Big Data Analytics – C-DAC ACTS, Pune
 - 🐍 Working with Python, Pandas and NumPy
-- 🗄️ Learning and practicing SQL and database concepts
+- 🗄️ Practicing SQL and database concepts
 - 📊 Exploring Statistics, EDA and Data Visualization
 - ⚡ Learning PySpark, Hadoop and Big Data processing
 - 🌱 Continuously improving my analytical and technical skills
@@ -52,15 +52,6 @@
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux" />
-</p>
-
----
-
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Preetam6000&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Preetam6000&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 </p>
 
 ---
