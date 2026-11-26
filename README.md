@@ -1,26 +1,172 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Preetam Patil
-======================================================================================================================================
 
-Full-Stack Developer (MERN) | AI-Integrated Web Apps
-----------------------------------------------------
+<!-- ================= HEADER ================= -->
 
-I build real, production-style web applications — not tutorial clones.
+<h1 align="center">Hi 👋, I'm Preetam Patil</h1>
 
-Focused on clean UI, scalable architecture, and practical backend fundamentals.
+<h3 align="center">
+  Data Analyst | Big Data Enthusiast | Python & SQL Developer
+</h3>
 
-Currently sharpening my skills to become job-ready, not just course-complete.
-
-* 🌍  I'm based in India 🇮🇳 (Kolhapur)
-* 🖥️  See my portfolio at [Portfolio](http://preetam-patil.vercel.app/)
-* ✉️  You can contact me at [pritampatil6000@gmail.com](mailto:pritampatil6000@gmail.com)
-* 🧠  I'm currently learning Data Structures & Algorithms (Python) , Advanced React patterns and Backend fundamentals (Node.js + Express)
-* 👥  I'm looking to collaborate on MERN stack applications, Frontend-heavy products with real users and AI-integrated web apps (chatbots, dashboards, tools)
-* 💬  Ask me about Actively improving my problem-solving skills and preparing for internships and real-world development roles.
-
-<p align="left">
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" alt="TailwindCSS" title="TailwindCSS" width="36" height="36" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" alt="Bootstrap" title="Bootstrap" width="36" height="36" /></a><a href="https://mui.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/materialui-colored.svg" alt="Material UI" title="Material UI" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" alt="React" title="React" width="36" height="36" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" alt="NodeJS" title="NodeJS" width="36" height="36" /></a><a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored-dark.svg" alt="Express" title="Express" width="36" height="36" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" alt="MongoDB" title="MongoDB" width="36" height="36" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" alt="MySQL" title="MySQL" width="36" height="36" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://vitejs.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vite-colored.svg" alt="Vite" title="Vite" width="36" height="36" /></a>
+<p align="center">
+  Turning raw data into meaningful insights and building
+  data-driven solutions.
 </p>
 
-### Socials
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Exploring+the+World+of+Data+Analytics;Building+ETL+Data+Pipelines;Learning+PySpark+%26+Big+Data;Transforming+Data+into+Insights" />
+</p>
 
-<p align="left"> <a href="https://www.linkedin.com/in/preetampatil6000" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a> <a href="https://www.github.com/preetamp6000" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.x.com/preetam3132" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" alt="Twitter" title="Twitter" /> </picture> </a> <a href="https://discord.com/users/pritampatil5257" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" alt="Discord" title="Discord" /> </picture> </a></p>
+---
+
+## 🚀 About Me
+
+I'm a Computer Science graduate passionate about **Data Analytics, Big Data Technologies, and Data Engineering**.
+
+I enjoy working with data, exploring patterns, solving analytical problems, and building practical data-driven applications.
+
+- 🎓 Completed B.Tech in Computer Science & Engineering.
+- 📚 Pursuing PGCP in Big Data Analytics at **C-DAC ACTS, Pune**.
+- 🐍 Working with Python, Pandas, NumPy and SQL.
+- 📊 Exploring Exploratory Data Analysis (EDA), Statistics and Data Visualization.
+- ⚡ Learning distributed data processing with PySpark and Hadoop.
+- 🔄 Interested in building ETL pipelines and scalable data solutions.
+- 🎯 Focused on becoming industry-ready through practical projects and continuous learning.
+- 📍 Based in Kolhapur, Maharashtra, India.
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming & Query Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,mysql,r" />
+</p>
+
+### Data Analytics & Visualization
+
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white"/>
+</p>
+
+### Big Data Technologies
+
+<p>
+  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Apache_Hive-FDEE21?style=for-the-badge&logo=apachehive&logoColor=black"/>
+  <img src="https://img.shields.io/badge/ETL-Data_Pipelines-blue?style=for-the-badge"/>
+</p>
+
+### Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+</p>
+
+### Tools & Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux" />
+</p>
+
+---
+
+## 💻 Featured Projects
+
+### 1. Retail Sales ETL Data Pipeline
+
+**Technologies:** Python | Pandas | SQLite | SQL
+
+- Built an ETL pipeline to process retail sales data.
+- Extracted raw data from CSV files.
+- Implemented data validation and error handling.
+- Separated valid and rejected records.
+- Transformed and loaded cleaned data into SQLite.
+- Generated pipeline execution summaries.
+
+**Pipeline Flow:**
+
+`Extract → Validate → Transform → Load → Report`
+
+🔗 [View Project](YOUR_PROJECT_REPOSITORY_LINK)
+
+### 2. Big Data Analytics with PySpark
+
+**Technologies:** Python | PySpark | Hadoop | Hive
+
+- Exploring distributed data processing.
+- Working with large datasets using Spark DataFrames.
+- Learning data transformation and aggregation.
+- Exploring Hadoop ecosystem and HDFS.
+
+🔗 [View Project](YOUR_PROJECT_REPOSITORY_LINK)
+
+### 3. Exploratory Data Analysis
+
+**Technologies:** Python | Pandas | NumPy | Matplotlib | Seaborn
+
+- Performing data cleaning and preprocessing.
+- Exploring statistical measures and distributions.
+- Identifying patterns, trends and outliers.
+- Building meaningful visualizations.
+- Practicing correlation and covariance analysis.
+
+🔗 [View Project](YOUR_PROJECT_REPOSITORY_LINK)
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Preetam6000&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Preetam6000&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Preetam6000&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced SQL and Database Concepts
+- Python for Data Analytics
+- Statistics for Data Analysis
+- Data Cleaning and Exploratory Data Analysis
+- PySpark and Distributed Computing
+- Hadoop Ecosystem and Big Data Processing
+- Data Engineering Fundamentals
+- Problem Solving with Python
+
+---
+
+## 🤝 Let's Connect
+
+I'm interested in connecting with professionals, developers and data enthusiasts.
+
+<p align="center">
+  <a href="YOUR_LINKEDIN_PROFILE">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="mailto:pritampatil6000@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://github.com/Preetam6000">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>"Learning by building. Growing through data."</i>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
